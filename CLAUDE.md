@@ -16,10 +16,11 @@ Se o projeto já existe, a arquitetura e os padrões **não** são definidos aqu
 
 ## Mapa do código
 Uma linha por pasta de código, com link para o README dela. Mantido pelo agente `documenter` a cada entrega.
-- [raiz (calc.py)](README.md) — funções de cálculo `soma` e `multiplica` e seus testes
+- [raiz (calc.py)](README.md) — funções de cálculo `soma`, `multiplica` e `divide` e seus testes
 
 ## Decisões do projeto
 Decisões de arquitetura e outras que quem chega ao projeto precisa conhecer. Uma entrada por decisão, com motivo. Mantido pelo agente `documenter`; o revisor humano confere antes do merge.
+- [2026-12-22 · feat(calc): adicionar função divide(a, b) com ValueError para b zero](docs/decisoes/2026-12-22-adicionar-fun-o-divide-a-b-em-calc-py-qu.md)
 - 2026-12-22 · feat(calc): adicionar função multiplica(a, b) · **`multiplica` segue o padrão de `soma`: função pura, `int` nos parâmetros e no retorno, sem validação de tipos.** Motivo: manter consistência com o módulo existente e o escopo do card. Alternativas descartadas: validar tipos e testar zero/negativos (fora do escopo do card).
 
 ## Regras inegociáveis

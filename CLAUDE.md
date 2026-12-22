@@ -16,11 +16,11 @@ Se o projeto já existe, a arquitetura e os padrões **não** são definidos aqu
 
 ## Mapa do código
 Uma linha por pasta de código, com link para o README dela. Mantido pelo agente `documenter` a cada entrega.
-- (vazio até a primeira entrega)
+- [raiz (calc.py)](README.md) — funções de cálculo `soma` e `multiplica` e seus testes
 
 ## Decisões do projeto
 Decisões de arquitetura e outras que quem chega ao projeto precisa conhecer. Uma entrada por decisão, com motivo. Mantido pelo agente `documenter`; o revisor humano confere antes do merge.
-- (vazio até a primeira entrega)
+- 2026-12-22 · feat(calc): adicionar função multiplica(a, b) · **`multiplica` segue o padrão de `soma`: função pura, `int` nos parâmetros e no retorno, sem validação de tipos.** Motivo: manter consistência com o módulo existente e o escopo do card. Alternativas descartadas: validar tipos e testar zero/negativos (fora do escopo do card).
 
 ## Regras inegociáveis
 - Nunca rode `git push`, `git merge`, `git rebase` nem `gh ...`: o orquestrador (`scripts/dev-flow.sh`) faz commit, push, PR e merge.
